@@ -1,7 +1,7 @@
-com\compilador\App$1.class
-com\compilador\MiLenguajeParser.class
-com\compilador\MiLenguajeVisitor.class
-com\compilador\MiLenguajeBaseVisitor.class
-com\compilador\App.class
-com\compilador\MiLenguajeLexer.class
-com\compilador\MiLenguajeParser$ProgramaContext.class
+com/compilador/App$1.class
+com/compilador/MiLenguajeParser.class
+com/compilador/MiLenguajeVisitor.class
+com/compilador/MiLenguajeParser$ProgramaContext.class
+com/compilador/App.class
+com/compilador/MiLenguajeLexer.class
+com/compilador/MiLenguajeBaseVisitor.class
