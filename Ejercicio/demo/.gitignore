@@ -1,0 +1,16 @@
+# Archivos compilados de Maven
+target/
+
+# Archivos Java generados por ANTLR
+src/main/java/com/compilador/MiLenguajeLexer.java
+src/main/java/com/compilador/MiLenguajeParser.java
+src/main/java/com/compilador/MiLenguajeVisitor.java
+src/main/java/com/compilador/MiLenguajeBaseVisitor.java
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Misc
+*.class
